@@ -3,26 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Context · 四件顺手的小工具</title>
+  <title>Context · 把复杂的连接，收进安静的日常</title>
   <meta name="description" content="Context 官网：kdview、AudioRouter、MediaMeta 与 NetMounter 的产品入口与导览。">
-  <meta name="theme-color" content="#f4f2ec">
-  <meta name="color-scheme" content="light">
-  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Context · Tools that stay out of the way">
+  <meta property="og:description" content="kdview, AudioRouter, MediaMeta and NetMounter.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://context-tech.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261214b">
 </head>
 <body>
-  <a class="skip-link" href="#products">跳到产品</a>
+  <a class="skip-link" href="#products" data-i18n="skip">跳到产品</a>
+
+  <div class="aurora" aria-hidden="true"></div>
 
   <header class="site-header">
     <div class="shell header-shell">
       <a class="brand" href="/" aria-label="Context 首页">
         <span class="brand-mark" aria-hidden="true">C</span>
-        <span>context</span>
+        <span class="brand-word">context<em>.</em></span>
       </a>
 
       <div class="header-actions">
-        <a class="quiet-link" href="mailto:jasinechen@gmail.com">jasinechen@gmail.com</a>
+        <button class="contact-button" type="button" data-contact-open>
+          <span data-i18n="contact">反馈与联系</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </button>
 
         <div class="lang-switch" role="group" aria-label="切换语言 / Switch language">
           <button type="button" data-lang-option="zh" aria-pressed="true">中文</button>
@@ -36,77 +46,83 @@
     <section class="products" aria-labelledby="products-title">
       <div class="shell">
         <div class="products-intro">
-          <h1 id="products-title" data-i18n="products_title">四个工具，各管一件事。</h1>
-          <p data-i18n="products_lede">不折叠，不等待，打开就是产品。每个入口都只做一件具体的事。</p>
+          <div class="intro-copy">
+            <h1 id="products-title" data-i18n="products_title">把复杂的连接，<br>收进安静的日常。</h1>
+            <p data-i18n="products_lede">四个工具，各自解决一件具体的事。没有多余的功能，也没有多余的等待。</p>
+          </div>
         </div>
 
         <div class="product-grid">
-          <a class="product product-kdview" href="https://kdview.context-tech.com" rel="noopener">
-            <span class="card-top">
-              <span class="glyph" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="5.5" y="2.5" width="13" height="19" rx="2"/><path d="M7.5 7h9M7.5 11h6.5M7.5 15h4.5"/></svg>
-              </span>
-              <span class="index">01</span>
-            </span>
-            <span class="product-body">
+          <a class="product product-kdview in-view" href="https://kdview.context-tech.com" rel="noopener">
+            <div class="product-media">
+              <img src="assets/kdview.jpg" alt="" width="1440" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span>01</span>
+                <span>Kindle · E-ink</span>
+              </div>
               <h2>kdview</h2>
-              <p data-i18n="kdview_copy">把闲置 Kindle 变成安静的桌面看板：照片、提醒、工作量和 HomePod 控制。</p>
+              <p data-i18n="kdview_copy">让闲置 Kindle 重新回到生活里，安静地放在客厅、玄关或书桌上。</p>
               <span class="product-link">
                 <span data-i18n="open">打开</span> kdview
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
               </span>
-            </span>
+            </div>
           </a>
 
           <a class="product product-audio" href="https://audiorouter.context-tech.com" rel="noopener">
-            <span class="card-top">
-              <span class="glyph" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 15V9m4 5V7m4 9V6m4 8v-6m4 5v-4"/><circle cx="12" cy="18" r="1.5"/></svg>
-              </span>
-              <span class="index">02</span>
-            </span>
-            <span class="product-body">
+            <div class="product-media">
+              <img src="assets/audiorouter.jpg" alt="" width="1440" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span>02</span>
+                <span>macOS · Audio</span>
+              </div>
               <h2>AudioRouter</h2>
-              <p data-i18n="audio_copy">让声音回到该去的地方。macOS 上的音频路径，看得清，也切得快。</p>
+              <p data-i18n="audio_copy">让声音更容易回到该去的地方，路径清晰，切换顺手。</p>
               <span class="product-link">
                 <span data-i18n="open">打开</span> AudioRouter
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
               </span>
-            </span>
+            </div>
           </a>
 
           <a class="product product-meta" href="https://mediameta.context-tech.com" rel="noopener">
-            <span class="card-top">
-              <span class="glyph" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="M7.5 15.5 12 10l3 3.5 2.5-3"/><circle cx="9" cy="8.5" r="1"/></svg>
-              </span>
-              <span class="index">03</span>
-            </span>
-            <span class="product-body">
+            <div class="product-media">
+              <img src="assets/mediameta.jpg" alt="" width="1440" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span>03</span>
+                <span>Media · Inspector</span>
+              </div>
               <h2>MediaMeta</h2>
-              <p data-i18n="meta_copy">把媒体参数放在眼前，不用再猜文件的真实规格。</p>
+              <p data-i18n="meta_copy">把媒体参数放在眼前，文件规格一眼可见，不需要再猜。</p>
               <span class="product-link">
                 <span data-i18n="open">打开</span> MediaMeta
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
               </span>
-            </span>
+            </div>
           </a>
 
           <a class="product product-mount" href="https://mounter.context-tech.com" rel="noopener">
-            <span class="card-top">
-              <span class="glyph" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 3.5 20 8v8l-8 4.5L4 16V8z"/><path d="M12 12v8m0-8L4 8m8 0 8 4"/></svg>
-              </span>
-              <span class="index">04</span>
-            </span>
-            <span class="product-body">
+            <div class="product-media">
+              <img src="assets/netmounter.jpg" alt="" width="1440" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span>04</span>
+                <span>macOS · Network</span>
+              </div>
               <h2>NetMounter</h2>
-              <p data-i18n="mount_copy">网络存储随用随接，少一步配置，多一分顺手。</p>
+              <p data-i18n="mount_copy">网络存储随用随接，像本地磁盘一样自然。</p>
               <span class="product-link">
                 <span data-i18n="open">打开</span> NetMounter
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
               </span>
-            </span>
+            </div>
           </a>
         </div>
       </div>
@@ -116,10 +132,33 @@
   <footer class="site-footer">
     <div class="shell footer-shell">
       <p><span class="brand-mark" aria-hidden="true">C</span> context-tech.com</p>
-      <a class="footer-link" href="mailto:jasinechen@gmail.com">jasinechen@gmail.com</a>
+      <button class="footer-link" type="button" data-contact-open>
+        <span data-i18n="contact">反馈与联系</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+      </button>
     </div>
   </footer>
 
-  <script src="script.js" defer></script>
+  <dialog class="contact-modal" id="contact-modal" aria-labelledby="contact-title">
+    <div class="contact-panel">
+      <div class="contact-panel-head">
+        <p class="eyebrow" data-i18n="contact_eyebrow">支持</p>
+        <h2 id="contact-title" data-i18n="contact_title">告诉我们你在用的产品。</h2>
+        <button class="contact-close" type="button" data-contact-close aria-label="关闭">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <p data-i18n="contact_body">无论是对产品有建议，还是遇到了具体问题，都可以直接告诉我们。</p>
+      <div class="contact-actions">
+        <a class="primary-link" id="contact-mail" href="#">
+          <span data-i18n="contact_mail">打开邮件应用</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+        <span class="contact-hint" data-i18n="contact_hint">发送前会自动填入收件人。</span>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js?v=20261214b" defer></script>
 </body>
 </html>
