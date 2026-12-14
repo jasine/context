@@ -98,6 +98,39 @@ document.querySelectorAll("[data-contact-close]").forEach((button) => {
   button.addEventListener("click", () => contactModal?.close());
 });
 
+let pointerFrame = 0;
+const updatePointer = (event) => {
+  if (pointerFrame) return;
+  pointerFrame = requestAnimationFrame(() => {
+    document.body.style.setProperty("--pointer-x", `${event.clientX}px`);
+    document.body.style.setProperty("--pointer-y", `${event.clientY}px`);
+    document.body.classList.add("pointer-active");
+    pointerFrame = 0;
+  });
+};
+
+window.addEventListener("pointermove", updatePointer, { passive: true });
+window.addEventListener("pointerleave", () => document.body.classList.remove("pointer-active"));
+
+document.querySelectorAll(".product").forEach((card) => {
+  card.addEventListener("pointermove", (event) => {
+    const rect = card.getBoundingClientRect();
+    const x = ((event.clientX - rect.left) / rect.width) * 100;
+    const y = ((event.clientY - rect.top) / rect.height) * 100;
+    card.style.setProperty("--pointer-x", `${x}%`);
+    card.style.setProperty("--pointer-y", `${y}%`);
+    card.style.setProperty("--pointer-nx", String(x / 100));
+    card.style.setProperty("--pointer-ny", String(y / 100));
+  });
+
+  card.addEventListener("pointerleave", () => {
+    card.style.setProperty("--pointer-x", "50%");
+    card.style.setProperty("--pointer-y", "50%");
+    card.style.setProperty("--pointer-nx", ".5");
+    card.style.setProperty("--pointer-ny", ".5");
+  });
+});
+
 const revealables = document.querySelectorAll(".product:not(.in-view)");
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver((entries) => {
