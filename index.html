@@ -14,7 +14,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261214b">
+  <link rel="stylesheet" href="styles.css?v=20261215">
 </head>
 <body>
   <a class="skip-link" href="#products" data-i18n="skip">跳到产品</a>
@@ -47,7 +47,7 @@
       <div class="shell">
         <div class="products-intro">
           <div class="intro-copy">
-            <h1 id="products-title" data-i18n="products_title">把复杂的连接，<br>收进安静的日常。</h1>
+            <h1 id="products-title" data-i18n-html="products_title">把复杂的连接，<br>收进<em>安静的日常</em>。</h1>
             <figure class="intro-quote">
               <blockquote data-i18n="quote_text">完美不是无以复加，而是减无可减。</blockquote>
               <figcaption data-i18n="quote_author">— Antoine de Saint-Exupéry</figcaption>
@@ -58,11 +58,11 @@
         <div class="product-grid">
           <a class="product product-kdview in-view" href="https://kdview.context-tech.com" rel="noopener">
             <div class="product-media">
-              <img src="assets/kdview.jpg" alt="" width="1440" height="900" loading="lazy" decoding="async">
+              <img src="assets/kdview.jpg" alt="" width="1440" height="900" loading="eager" fetchpriority="high" decoding="async">
             </div>
             <div class="product-body">
               <div class="product-meta">
-                <span>01</span>
+                <span class="dot" aria-hidden="true"></span>
                 <span>Kindle · E-ink</span>
               </div>
               <h2>kdview</h2>
@@ -80,7 +80,7 @@
             </div>
             <div class="product-body">
               <div class="product-meta">
-                <span>02</span>
+                <span class="dot" aria-hidden="true"></span>
                 <span>macOS · Audio</span>
               </div>
               <h2>AudioRouter</h2>
@@ -98,7 +98,7 @@
             </div>
             <div class="product-body">
               <div class="product-meta">
-                <span>03</span>
+                <span class="dot" aria-hidden="true"></span>
                 <span>Media · Inspector</span>
               </div>
               <h2>MediaMeta</h2>
@@ -116,7 +116,7 @@
             </div>
             <div class="product-body">
               <div class="product-meta">
-                <span>04</span>
+                <span class="dot" aria-hidden="true"></span>
                 <span>macOS · Network</span>
               </div>
               <h2>NetMounter</h2>
@@ -162,6 +162,6 @@
     </div>
   </dialog>
 
-  <script src="script.js?v=20261214b" defer></script>
+  <script src="script.js?v=20261215" defer></script>
 </body>
 </html>

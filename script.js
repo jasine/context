@@ -2,7 +2,7 @@ const strings = {
   zh: {
     title: "Context · 把复杂的连接，收进安静的日常",
     description: "Context 官网：kdview、AudioRouter、MediaMeta 与 NetMounter 的产品入口与导览。",
-    products_title: "把复杂的连接，<br>收进安静的日常。",
+    products_title: "把复杂的连接，<br>收进<em>安静的日常</em>。",
     quote_text: "完美不是无以复加，而是减无可减。",
     quote_author: "— Antoine de Saint-Exupéry",
     kdview_copy: "给闲置 Kindle 一个新的角色：照片、提醒事项、工作用量与 HomePod 控制，安静地放在客厅或桌面。",
@@ -21,7 +21,7 @@ const strings = {
   en: {
     title: "Context · Complex connections, quietly usable",
     description: "Context is the home for kdview, AudioRouter, MediaMeta and NetMounter.",
-    products_title: "Complex connections, <br>quietly usable.",
+    products_title: "Complex connections, <br>quietly <em>usable</em>.",
     quote_text: "Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away.",
     quote_author: "— Antoine de Saint-Exupéry",
     kdview_copy: "Give an idle Kindle a new role as a calm dashboard for photos, reminders, work metrics, and HomePod music.",
@@ -52,6 +52,12 @@ const setLanguage = (lang) => {
     const key = node.dataset.i18n;
     if (!dictionary[key]) return;
     node.textContent = dictionary[key];
+  });
+
+  document.querySelectorAll("[data-i18n-html]").forEach((node) => {
+    const key = node.dataset.i18nHtml;
+    if (!dictionary[key]) return;
+    node.innerHTML = dictionary[key];
   });
 
   document.querySelectorAll("[data-lang-option]").forEach((button) => {
