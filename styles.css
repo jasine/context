@@ -157,6 +157,7 @@ a { color: inherit; }
   color: #d8d8d3;
   text-decoration: none;
   font-size: .95rem;
+  white-space: nowrap;
   transition: color .2s ease, border-color .2s ease, background-color .2s ease;
 }
 .contact-button:hover {
@@ -224,6 +225,11 @@ a { color: inherit; }
   letter-spacing: -0.035em;
   text-wrap: balance;
   max-inline-size: 18ch;
+}
+
+[data-lang="zh"] .products-intro h1 {
+  letter-spacing: -.015em;
+  line-height: 1.05;
 }
 
 .products-intro p {
@@ -376,6 +382,7 @@ a { color: inherit; }
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  white-space: nowrap;
 }
 
 .contact-modal {
@@ -422,9 +429,19 @@ a { color: inherit; }
   line-height: 1.1;
 }
 
+[data-lang="zh"] .contact-panel h2 {
+  letter-spacing: 0;
+  line-height: 1.28;
+}
+
 .contact-modal p {
   margin: 16px 0 24px;
   color: var(--muted);
+}
+
+[data-lang="zh"] .contact-modal p,
+[data-lang="zh"] .products-intro blockquote {
+  line-height: 1.7;
 }
 
 .contact-actions {
