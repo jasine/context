@@ -197,6 +197,26 @@ a { color: inherit; }
 
 .products-intro { margin-bottom: 44px; }
 
+.products-intro .intro-quote {
+  margin: 24px 0 0;
+  max-inline-size: 56ch;
+}
+
+.products-intro blockquote {
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(1.05rem, 1rem + .55vw, 1.28rem);
+  line-height: 1.55;
+  font-style: italic;
+}
+
+.products-intro figcaption {
+  margin-top: 10px;
+  color: #8d8c86;
+  font-size: .9rem;
+  letter-spacing: .04em;
+}
+
 .products-intro h1 {
   margin: 0;
   font-size: clamp(2.7rem, 1.6rem + 4vw, 4.9rem);
